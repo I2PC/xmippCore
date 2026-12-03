@@ -760,6 +760,26 @@ private:
         MDL::addLabelAlias(MDL_ZSIZE, "Zsize"); //3.0
 
 
+        /** Fede labels */
+        MDL::addLabel(MDL_LIKELIHODD_I, LABEL_DOUBLE, "likelihood_I");
+        MDL::addLabel(MDL_LIKELIHODD_ISUBP, LABEL_DOUBLE, "likelihood_IsubP");
+        MDL::addLabel(MDL_LIKELIHODD_DELTA, LABEL_DOUBLE, "likelihood_delta");
+        MDL::addLabel(MDL_ENTROPY_I, LABEL_DOUBLE, "entropy_I");
+        MDL::addLabel(MDL_ENTROPY_ISUBP, LABEL_DOUBLE, "entropy_IsubP");
+        MDL::addLabel(MDL_ENTROPY_DELTA, LABEL_DOUBLE, "entropy_delta");
+        MDL::addLabel(MDL_KULLBACK_LIEBER_I, LABEL_DOUBLE, "kullbackLeibler_I");
+        MDL::addLabel(MDL_KULLBACK_LIEBER_ISUBP, LABEL_DOUBLE, "kullbackLeibler_IsubP");
+        MDL::addLabel(MDL_KULLBACK_LIEBER_DELTA, LABEL_DOUBLE, "kullbackLeibler_delta");
+        MDL::addLabel(MDL_RADIAL_LIKELIHOOD_I, LABEL_DOUBLE, "radialLikelihood_I");
+        MDL::addLabel(MDL_RADIAL_LIKELIHOOD_ISUBP, LABEL_DOUBLE, "radialLikelihood_IsubP");
+        MDL::addLabel(MDL_RADIAL_LIKELIHOOD_DELTA, LABEL_DOUBLE, "radialLikelihood_delta");
+        MDL::addLabel(MDL_CROSS_ENTROPY_I, LABEL_DOUBLE, "crossEntropy_I");
+        MDL::addLabel(MDL_CROSS_ENTROPY_ISUBP, LABEL_DOUBLE, "crossEntropy_IsubP");
+        MDL::addLabel(MDL_CROSS_ENTROPY_DELTA, LABEL_DOUBLE, "crossEntropy_delta");
+        MDL::addLabel(MDL_ENERGY_I, LABEL_DOUBLE, "energy_I");
+        MDL::addLabel(MDL_ENERGY_ISUBP, LABEL_DOUBLE, "energy_IsubP");
+        MDL::addLabel(MDL_ENERGY_DELTA, LABEL_DOUBLE, "energy_delta");
+
         /*Relion labels */
         MDL::addLabel(RLN_AREA_ID, LABEL_SIZET, "rlnAreaId");
         MDL::addLabel(RLN_AREA_NAME, LABEL_STRING, "rlnAreaName");
