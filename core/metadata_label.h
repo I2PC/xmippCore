@@ -518,6 +518,26 @@ enum MDLabel
     MDL_ZSCORE_SNR2, ///< Z Score (double)
     MDL_ZSIZE, ///< Z size (int)
 
+    /** Fede labels */
+    MDL_LIKELIHODD_I, ///< Log-likelihood of the particle (double)
+    MDL_LIKELIHODD_ISUBP, ///< Log-likelihood of the projection-subtracted particle (double)
+    MDL_LIKELIHODD_DELTA, ///< Difference in log-likelihood (I - IsubP) (double)
+    MDL_ENTROPY_I, ///< Entropy of the particle (double)
+    MDL_ENTROPY_ISUBP, ///< Entropy of the projection-subtracted particle (double)
+    MDL_ENTROPY_DELTA, ///< Difference in entropy (I - IsubP) (double)
+    MDL_KULLBACK_LIEBER_I, ///< Kullback-Leibler divergence of the particle (double)
+    MDL_KULLBACK_LIEBER_ISUBP, ///< Kullback-Leibler divergence of the projection-subtracted particle (double)
+    MDL_KULLBACK_LIEBER_DELTA, ///< Difference in Kullback-Leibler (I - IsubP) (double)
+    MDL_RADIAL_LIKELIHOOD_I, ///< Radial log-likelihood of the particle (double)
+    MDL_RADIAL_LIKELIHOOD_ISUBP, ///< Radial log-likelihood of the projection-subtracted particle (double)
+    MDL_RADIAL_LIKELIHOOD_DELTA, ///< Difference in radial log-likelihood (I - IsubP) (double)
+    MDL_CROSS_ENTROPY_I, ///< Cross entropy of the particle (double)
+    MDL_CROSS_ENTROPY_ISUBP, ///< Cross entropy of the projection-subtracted particle (double)
+    MDL_CROSS_ENTROPY_DELTA, ///< Difference in cross entropy (I - IsubP) (double)
+    MDL_ENERGY_I, ///< Energy in ROI of the particle (double)
+    MDL_ENERGY_ISUBP, ///< Energy in ROI of the projection-subtracted particle (double)
+    MDL_ENERGY_DELTA, ///< Difference in energy (I - IsubP) (double)
+
     /** RELION labels */
     RLN_AREA_ID, ///< ID for the area (or field of view). If one does not use (tilt) series, area would be the same as micrograph...
     RLN_AREA_NAME, ///< Name for the area (or field of view). If one does not use (tilt) series, area would be the same as micrograph...
